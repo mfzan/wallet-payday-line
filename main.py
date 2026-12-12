@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "I held $1,840 at 09:00; rent took $950, the card minimum took $612, "
-    "groceries took $271 \u2014 now I'm mostly loyalty cards."
+    "I held $1,840 at 09:00; rent evicted $950 at 09:04, the card minimum "
+    "took $612 at 09:11, groceries $271 by noon \u2014 $7 left, and I'm a "
+    "leather Airbnb for loyalty cards."
 )
 
 
